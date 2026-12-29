@@ -1,0 +1,17 @@
+[toolchain]
+anchor_version = "1.2.1"
+solana_version = "4.1.2"
+
+[features]
+resolution = true
+skip-lint = false
+
+[programs.localnet]
+t1lt = "5MTnZhhcUHGXT4dzYWGiUSxuoU2i3W4Ug9cv3LFWDsa8"
+
+[programs.devnet]
+t1lt = "5MTnZhhcUHGXT4dzYWGiUSxuoU2i3W4Ug9cv3LFWDsa8"
+
+[provider]
+cluster = "localnet"
+wallet = "~/.config/solana/id.json"
